@@ -1,0 +1,120 @@
+/* ─── Reset & Base ─────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Colors */
+  --color-bg:          #020817;
+  --color-bg-card:     #0f172a;
+  --color-bg-elevated: #1e293b;
+  --color-border:      #1e293b;
+  --color-border-mid:  #334155;
+
+  --color-text-primary:   #f1f5f9;
+  --color-text-secondary: #e2e8f0;
+  --color-text-muted:     #94a3b8;
+  --color-text-dim:       #64748b;
+  --color-text-dimmer:    #475569;
+  --color-text-dimmest:   #334155;
+
+  --color-blue:       #3b82f6;
+  --color-blue-light: #60a5fa;
+  --color-blue-sky:   #38bdf8;
+  --color-blue-dark:  #1d4ed8;
+  --color-blue-deep:  #0ea5e9;
+
+  --color-green:      #4ade80;
+  --color-green-dark: #16a34a;
+  --color-green-bg:   #0d4a2c;
+  --color-green-btn:  #14532d;
+  --color-green-text: #86efac;
+
+  --color-red:      #f87171;
+  --color-red-dark: #dc2626;
+  --color-red-bg:   #4a0d0d;
+  --color-red-btn:  #7f1d1d;
+  --color-red-text: #fca5a5;
+
+  --color-amber:      #fbbf24;
+  --color-amber-dark: #d97706;
+  --color-amber-bg:   #4a3a0d;
+  --color-amber-text: #fde68a;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'DM Sans', 'Segoe UI', sans-serif;
+  --font-mono:    'DM Mono', monospace;
+
+  /* Spacing */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-mid:  0.2s ease;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+input, button, textarea, select {
+  font-family: inherit;
+}
+
+::placeholder {
+  color: #64748b;
+  opacity: 1;
+}
+
+::-webkit-input-placeholder {
+  color: #64748b;
+  opacity: 1;
+}
+
+::-moz-placeholder {
+  color: #64748b;
+  opacity: 1;
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-mid);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-dim);
+}
